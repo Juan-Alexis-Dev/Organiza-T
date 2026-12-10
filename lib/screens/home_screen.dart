@@ -30,7 +30,7 @@ class HomeScreen extends StatelessWidget { // Pantalla principal que muestra un 
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('OrganizaApp'),
+        title: const Text('Organiza-T'),
         actions: [
           IconButton(
             tooltip: 'Ajustes',
@@ -101,7 +101,7 @@ class HomeScreen extends StatelessWidget { // Pantalla principal que muestra un 
                 ),
               ),
               TextButton(
-                onPressed: () =>
+                onPressed: () => // Navega a la pantalla de tareas para ver todas las tareas pendientes
                     Navigator.pushNamed(context, TasksScreen.routeName),
                 child: const Text('Ver todas'),
               ),
@@ -189,7 +189,7 @@ class HomeScreen extends StatelessWidget { // Pantalla principal que muestra un 
   }
 }
 
-class _Vacio extends StatelessWidget {
+class _Vacio extends StatelessWidget { // Widget que muestra un mensaje y un ícono cuando no hay elementos (tareas o hábitos) para mostrar
   final IconData icono;
   final String texto;
   const _Vacio({required this.icono, required this.texto});
